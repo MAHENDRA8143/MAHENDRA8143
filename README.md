@@ -31,8 +31,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dracula"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dracula"/>
+<img src="https://github-readme-stats.vercel.app/api?username=MAHENDRA8143&show_icons=true&theme=dracula"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MAHENDRA8143&layout=compact&theme=dracula"/>
 </p>
 
 ---
@@ -40,7 +40,7 @@
 ## 🔥 Streak Stats
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dracula"/>
+<img src="https://streak-stats.demolab.com?user=MAHENDRA8143&theme=dracula"/>
 </p>
 
 ---
@@ -62,8 +62,8 @@
 ## 📫 Connect With Me
 
 <p align="left">
-<a href="https://linkedin.com/in/YOUR_LINK"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail"/></a>
+<a href="https://linkedin.com/in/https://www.linkedin.com/in/mahendra-doddi-015a90270/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/></a>
+<a href="mailto:mahendra8143411340@gmail.com"><img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail"/></a>
 </p>
 
 ---
